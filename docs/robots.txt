@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ksadirectory.github.io/technician-repair-thlajat-wfryzrat-hafar-albatin/sitemap.xml
